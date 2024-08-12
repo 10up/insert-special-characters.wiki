@@ -34,3 +34,25 @@ Special characters should work in various blocks like paragraphs , Headings, etc
 <img width="839" alt="image" src="https://github.com/user-attachments/assets/c244e98a-79db-428e-a1fe-443cb973f324">
 
 </details>
+
+---
+
+### Filter/Search different types of Special Characters
+There are different types of filters the user can apply and characters will appear based on which filter is applied
+
+**Test steps:**
+
+1. Login with wp-admin
+1. Create a new post
+1. Add paragraph block 
+1. Select any character Click on the down arrow and select Special Characters filter like Misc, Currency, etc..
+1. Publish a post
+
+
+**Expected Result:**
+
+1. When a filter (e.g., Miscellaneous, Currency, Symbols) is applied, only the relevant special characters should be displayed in the character.
+1. Users should be able to insert these filtered special characters into the Paragraph block without any issues.
+
+---
+
